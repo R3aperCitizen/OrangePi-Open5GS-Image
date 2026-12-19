@@ -1,0 +1,7 @@
+# Build output: images and logs (images belong in GitHub Releases)
+output/
+*.img
+*.img.xz
+*.sha
+SHA256SUMS
+*.log
