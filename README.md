@@ -102,8 +102,6 @@ sysctl net.ipv4.ip_forward            # = 1
 sudo iptables -t nat -S POSTROUTING   # MASQUERADE rule for 10.45.0.0/16
 ```
 
-Alternatively, you can install the Open5GS WebUI (it requires Node.js) by following the [official guide](https://open5gs.org/open5gs/docs/guide/01-quickstart/).
-
 ### NAT for the UEs
 
 The image already applies IPv4 NAT to the default UE subnet, `10.45.0.0/16`. This is equivalent to:
